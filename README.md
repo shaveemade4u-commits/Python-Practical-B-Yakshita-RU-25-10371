@@ -28,8 +28,6 @@ All supporting input and output files are kept inside their respective unit fold
 
 Use Python 3. For Unit 5, install the required packages:
 
-```bash
-python -m pip install pandas matplotlib
-```
+
 
 
