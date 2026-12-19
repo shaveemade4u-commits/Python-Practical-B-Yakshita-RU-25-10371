@@ -24,9 +24,6 @@
 
 All supporting input and output files are kept inside their respective unit folders.
 
-## How to Run
-
-Use Python 3. For Unit 5, install the required packages:
 
 
 
