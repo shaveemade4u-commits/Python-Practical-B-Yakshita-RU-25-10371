@@ -32,8 +32,4 @@ Use Python 3. For Unit 5, install the required packages:
 python -m pip install pandas matplotlib
 ```
 
-Open a terminal in the relevant unit folder and run a program, for example:
 
-```bash
-python Q1.2.py
-```
